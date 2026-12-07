@@ -3,3 +3,5 @@ my cs study plan
 2.python
 3.git and github
 4.data structures and algorithms
+5.linux
+6.github projects
