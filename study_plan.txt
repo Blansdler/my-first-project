@@ -1,4 +1,4 @@
-my cs study plan
+my compuer science roadmap
 1.c++
 2.python
 3.git and github
