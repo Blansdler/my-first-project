@@ -5,3 +5,8 @@ my cs study plan
 4.data structures and algorithms
 5.linux
 6.github projects
+
+my learniing goals
+1.understand the fundamentals of computer science.
+2.improve independent programming ability.
+3.complete a systematic DSA course.
