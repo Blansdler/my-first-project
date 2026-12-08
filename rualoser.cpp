@@ -13,9 +13,13 @@ int main()
     {
         cout<<"not bad bro!"<<endl;
     }
+    else if(score>=660)
+    {
+        cout<<"you can't enter top universities!"<<endl;
+    }
     else
     {
-        cout<<"you loser!"<<endl;
+        cout<<"you should take gaokao again!"<<endl;
     }
     return 0;
 }
