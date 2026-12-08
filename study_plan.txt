@@ -5,6 +5,7 @@ my cs study plan
 4.data structures and algorithms
 5.linux
 6.github projects
+7.learn git advanced operations
 
 my learniing goals
 1.understand the fundamentals of computer science.
